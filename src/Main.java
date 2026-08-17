@@ -7,6 +7,7 @@ void main() {
     System.out.println("Quantos alunos seram cadastrados?");
 
     Integer NumeroAlunos = leitor.nextInt();
+    leitor.nextLine();
 
     Double notaSingularFinal = 0.0;
 
@@ -18,7 +19,6 @@ void main() {
 
     for (int i = 0; i < NumeroAlunos; i++) {
         System.out.println("qual o nome do aluno?");
-        leitor.nextLine();
         nomes[i] = leitor.nextLine();
         System.out.println("qual a primeira nota?");
         Double nota1 = leitor.nextDouble();
